@@ -83,13 +83,13 @@
 
 
 # Task and List Fields
-|Field name|Short hand syntax|
-|---|---|
-|due|`🗓️YYYY-MM-DD`|
-|completion|`✅YYYY-MM-DD`|
-|created|`➕YYYY-MM-DD`|
-|start|`🛫YYYY-MM-DD`|
-|scheduled|`⏳YYYY-MM-DD`|
+| Field name | Short hand syntax |
+| ---------- | ----------------- |
+| due        | `🗓️YYYY-MM-DD`   |
+| completion | `✅YYYY-MM-DD`     |
+| created    | `➕YYYY-MM-DD`     |
+| start      | `🛫YYYY-MM-DD`    |
+| scheduled  | `⏳YYYY-MM-DD`     |
 
 ## Implicit Fields
 |Field name|Data Type|Description|

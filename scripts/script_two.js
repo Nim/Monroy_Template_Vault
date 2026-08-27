@@ -8,7 +8,7 @@ module.exports = async (params) => {
     const fs = require('fs');
     const path = require('path');
 
-    const yearWeek = await inputPrompt("📅 YYYY-WW (e.g. 2023-52)");
+    const yearWeek = await inputPrompt("📅 YYYY-WW (e.g. 2024-01)");
     const [year, weekNumber] = yearWeek.split('-').map(part => parseInt(part));
 
     if (isNaN(year) || isNaN(weekNumber)) {
@@ -29,7 +29,8 @@ module.exports = async (params) => {
         const dateString = `${currentDate.getFullYear()}-${String(currentDate.getMonth() + 1).padStart(2, '0')}-${String(currentDate.getDate()).padStart(2, '0')}`;
 
         const monthFolderPath = path.join(yearPath, `${dateString.substring(0, 7)}`);
-        weekFolderPath = path.join(monthFolderPath, `W${String(weekNumber).padStart(2, '0')}`);
+        //weekFolderPath = path.join(monthFolderPath, `W${String(weekNumber).padStart(2, '0')}`);
+        weekFolderPath = path.join(yearPath, `${year.toString()}-${String(weekNumber).padStart(2, '0')}`);
         if (!fs.existsSync(weekFolderPath)) {
             fs.mkdirSync(weekFolderPath, { recursive: true });
         }
@@ -52,7 +53,7 @@ module.exports = async (params) => {
     }
 
     // Create the weekly summary file
-    const weeklyFilePath = path.join(weekFolderPath, `W${String(weekNumber).padStart(2, '0')}.md`);
+    const weeklyFilePath = path.join(weekFolderPath, `KW${String(weekNumber).padStart(2, '0')}.md`);
     if (weekFolderPath) {
         const weeklyTemplateContent = await getWeeklyTemplateContent(params.app);
         if (weeklyTemplateContent) {

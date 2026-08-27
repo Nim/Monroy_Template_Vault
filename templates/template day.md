@@ -1,14 +1,5 @@
 # Daily Tasks
-- [ ] Shower
-- [ ] Cleanse and moisturize
-- [ ] Breakfast
-- [ ] Hydrate and take vitamins
-- [ ] Brush teeth
-- [ ] Lunch
-- [ ] Dinner
-- [ ] Floss & brush
-- [ ] Wear retainers
-- [ ] Cleanse and moisturizer
+- [ ] 
 
 # Recurring Effort Tasks
 ```dataview
@@ -17,11 +8,11 @@ WHERE !completed  AND (start = this.date) AND contains(text, "🔁 ")
 ```
 
 # Soft Scheduled Tasks
+- [ ] 
 
 
 
 
 
 
-
-*template day version: 0.0*
+*template day version: 0.2

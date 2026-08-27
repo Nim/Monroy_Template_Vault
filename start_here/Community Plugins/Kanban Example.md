@@ -7,6 +7,7 @@ kanban-plugin: basic
 ## To Do
 
 - [ ] Finish HW
+- [ ] test
 
 
 ## Doing

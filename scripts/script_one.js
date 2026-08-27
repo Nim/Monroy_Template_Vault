@@ -25,13 +25,15 @@ module.exports = async (params) => {
     }
 
     for (let month = 0; month < 12; month++) {
-        const monthPath = path.join(yearPath, `${year}-${String(month + 1).padStart(2, '0')}`);
+        //const monthPath = path.join(yearPath, `${year}-${String(month + 1).padStart(2, '0')}`);
+        const monthPath = path.join(yearPath, `${year}`);
         fs.mkdirSync(monthPath, { recursive: true });
 
         let day = new Date(year, month, 1);
         while (day.getMonth() === month) {
             const weekNumber = getWeekNumber(day);
-            const weekPath = path.join(monthPath, `W${String(weekNumber).padStart(2, '0')}`);
+            //const weekPath = path.join(monthPath, `KW${String(weekNumber).padStart(2, '0')}`);
+            const weekPath = path.join(yearPath, `${year}-${String(weekNumber).padStart(2, '0')}`);
             fs.mkdirSync(weekPath, { recursive: true });
 
             day.setDate(day.getDate() + 7); // Go to the next week

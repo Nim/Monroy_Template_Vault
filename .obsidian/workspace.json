@@ -2,111 +2,377 @@
   "main": {
     "id": "0ffda09c1ca94938",
     "type": "split",
+    "ophidian:layout-settings": {
+      "pane-relief:sliding-panes": {
+        "active": true
+      }
+    },
     "children": [
       {
-        "id": "f353ddcaafd0b2c7",
+        "id": "e30a1e9fd49ab031",
         "type": "tabs",
         "children": [
           {
-            "id": "f50a0db8c3018a43",
+            "id": "48f23fc065e922ef",
             "type": "leaf",
             "pane-relief:history-v1": {
-              "pos": 1,
+              "pos": 0,
               "stack": [
-                {
-                  "title": "!start_here",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here (check if same then delete)/!start_here.md\",\"mode\":\"source\",\"source\":false}}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":0}"
-                },
                 {
                   "state": "{}",
                   "eState": "{}"
                 },
                 {
-                  "title": "Appearance",
+                  "title": "2024-06-24",
                   "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here (check if same then delete)/Appearance.md\",\"mode\":\"source\",\"source\":false}}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
-                },
-                {
-                  "title": "!start_here",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here (check if same then delete)/!start_here.md\",\"mode\":\"source\",\"source\":false}}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
-                },
-                {
-                  "title": "!start_here",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/!start_here.md\",\"mode\":\"source\",\"source\":false}}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
-                },
-                {
-                  "title": "!start_here",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here (check if same then delete)/!start_here.md\",\"mode\":\"source\",\"source\":false}}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
-                },
-                {
-                  "title": "!start_here",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Command Center/!start_here.md\",\"mode\":\"source\",\"source\":false}}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
-                },
-                {
-                  "title": "README",
-                  "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"README.md\",\"mode\":\"source\",\"source\":false}}",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Tasks/2024/2024-26/2024-06-24.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"2024-06-24\"}",
                   "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
                 },
                 {
                   "title": "Hotkeys",
                   "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Hotkeys.md\",\"mode\":\"source\",\"source\":false}}",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Hotkeys.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Hotkeys\"}",
                   "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
                 },
                 {
                   "title": "Files & Links",
                   "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Files & Links.md\",\"mode\":\"source\",\"source\":false}}",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Files & Links.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Files & Links\"}",
                   "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":0}"
+                },
+                {
+                  "title": "Editor",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Editor.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Editor\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":0.7231638418079096}"
                 },
                 {
                   "title": "Core plugins",
                   "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Core plugins.md\",\"mode\":\"source\",\"source\":false}}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":0.7484963243484072}"
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Core plugins.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Core plugins\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":0}"
                 },
                 {
                   "title": "Appearance",
                   "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Appearance.md\",\"mode\":\"source\",\"source\":false}}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":20.267914783731438}"
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Appearance.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Appearance\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":4.520460358056266}"
                 },
                 {
                   "title": "!why_obsidian",
                   "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/!why_obsidian.md\",\"mode\":\"source\",\"source\":false}}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":16.51802120141343}"
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/!why_obsidian.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"!why_obsidian\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":14.434836597618107}"
                 },
                 {
                   "title": "!start_here",
                   "icon": "lucide-file",
-                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/!start_here.md\",\"mode\":\"source\",\"source\":false}}",
-                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":4.009010600706714}"
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/!start_here.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"!start_here\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":5.925566343042071}"
+                },
+                {
+                  "title": "Workspaces Plus",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Workspaces Plus.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Workspaces Plus\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "Text Format",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Text Format.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Text Format\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":0}"
+                },
+                {
+                  "title": "Status Bar Pomodoro Timer",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Status Bar Pomodoro Timer.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Status Bar Pomodoro Timer\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":4.365786556071121}"
+                },
+                {
+                  "title": "Sort & Permute Lines",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Sort & Permute Lines.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Sort & Permute Lines\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "Settings Search",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Settings Search.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Settings Search\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "Recent Files",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Recent Files.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Recent Files\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "Quiet Outline",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Quiet Outline.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Quiet Outline\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "QuickAdd",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/QuickAdd.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"QuickAdd\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "Quick Switcher++",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Quick Switcher++.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Quick Switcher++\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "Quick Explorer",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Quick Explorer.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Quick Explorer\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":0}"
+                },
+                {
+                  "title": "Pane Relief",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Pane Relief.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Pane Relief\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "Natural Language Dates",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Natural Language Dates.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Natural Language Dates\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "Mousewheel Image Zoom",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Mousewheel Image Zoom.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Mousewheel Image Zoom\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "Metadata Menu",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Metadata Menu.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Metadata Menu\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "Kanban Example",
+                  "icon": "lucide-trello",
+                  "state": "{\"type\":\"kanban\",\"state\":{\"file\":\"start_here/Community Plugins/Kanban Example.md\",\"kanbanViewState\":{\"kanban-plugin\":\"board\",\"list-collapse\":[]}},\"icon\":\"lucide-trello\",\"title\":\"Kanban Example\"}",
+                  "eState": "{}"
+                },
+                {
+                  "title": "Kanban",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Kanban.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Kanban\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":0}"
+                },
+                {
+                  "title": "Kanban Example",
+                  "icon": "lucide-trello",
+                  "state": "{\"type\":\"kanban\",\"state\":{\"file\":\"start_here/Community Plugins/Kanban Example.md\",\"kanbanViewState\":{\"kanban-plugin\":\"board\",\"list-collapse\":[]}},\"icon\":\"lucide-trello\",\"title\":\"Kanban Example\"}",
+                  "eState": "{}"
+                },
+                {
+                  "title": "Kanban",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Kanban.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Kanban\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":0}"
+                },
+                {
+                  "title": "Kanban Example",
+                  "icon": "lucide-trello",
+                  "state": "{\"type\":\"kanban\",\"state\":{\"file\":\"start_here/Community Plugins/Kanban Example.md\",\"kanbanViewState\":{\"kanban-plugin\":\"board\",\"list-collapse\":[]}},\"icon\":\"lucide-trello\",\"title\":\"Kanban Example\"}",
+                  "eState": "{}"
+                },
+                {
+                  "title": "Kanban",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Kanban.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Kanban\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":0}"
+                },
+                {
+                  "title": "Janitor",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Janitor.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Janitor\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":3.052169855342977}"
+                },
+                {
+                  "title": "Hover Editor",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Hover Editor.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Hover Editor\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "Hotkeys++",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Hotkeys++.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Hotkeys++\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "Editor Syntax Highlight",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Editor Syntax Highlight.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Editor Syntax Highlight\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":0}"
+                },
+                {
+                  "title": "Custom File Explorer Sorting",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Custom File Explorer Sorting.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Custom File Explorer Sorting\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":1.646573515930998}"
+                },
+                {
+                  "title": "Community Plugins",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Community Plugins.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Community Plugins\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":3.8129449838187703}"
+                },
+                {
+                  "title": "Commander",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Commander.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Commander\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "Calendar",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Calendar.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Calendar\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "!start_here",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"scripts/!start_here.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"!start_here\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "W01",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Planner/2024/2024-01/W01/W01.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"W01\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "2024-01-02",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Planner/2024/2024-01/W01/2024-01-02.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"2024-01-02\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "2024-01-01",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Planner/2024/2024-01/W01/2024-01-01.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"2024-01-01\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "0 Overview",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Efforts/Intellectual/Radiology Report Generation/1_charter/0 Overview.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"0 Overview\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "Someday Maybe",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Command Center/Someday Maybe.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Someday Maybe\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "Inbox",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Command Center/Inbox.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Inbox\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "Effort Dashboard",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Command Center/Effort Dashboard.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Effort Dashboard\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":0}"
+                },
+                {
+                  "title": "!start_here",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"Command Center/!start_here.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"!start_here\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":0.4986365407089988}"
+                },
+                {
+                  "title": "Screenshot 2023-12-29 at 11.59.02 PM",
+                  "icon": "lucide-image",
+                  "state": "{\"type\":\"image\",\"state\":{\"file\":\"Command Center/images/Screenshot 2023-12-29 at 11.59.02 PM.png\"},\"icon\":\"lucide-image\",\"title\":\"Screenshot 2023-12-29 at 11.59.02 PM\"}",
+                  "eState": "{}"
+                },
+                {
+                  "title": "Quick Explorer",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Quick Explorer.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Quick Explorer\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "!start_here",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"scripts/!start_here.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"!start_here\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "Quick Explorer",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Quick Explorer.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Quick Explorer\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "Recent Files",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Recent Files.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Recent Files\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "Sort & Permute Lines",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Sort & Permute Lines.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Sort & Permute Lines\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "Workspaces Plus",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Workspaces Plus.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Workspaces Plus\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "Text Format",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Text Format.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Text Format\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":0}"
+                },
+                {
+                  "title": "Status Bar Pomodoro Timer",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Status Bar Pomodoro Timer.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Status Bar Pomodoro Timer\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}},\"scroll\":2.3953059839006885}"
+                },
+                {
+                  "title": "Text Format",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Text Format.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Text Format\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
+                },
+                {
+                  "title": "Workspaces Plus",
+                  "icon": "lucide-file",
+                  "state": "{\"type\":\"markdown\",\"state\":{\"file\":\"start_here/Community Plugins/Workspaces Plus.md\",\"mode\":\"source\",\"source\":false},\"icon\":\"lucide-file\",\"title\":\"Workspaces Plus\"}",
+                  "eState": "{\"cursor\":{\"from\":{\"line\":0,\"ch\":0},\"to\":{\"line\":0,\"ch\":0}}}"
                 }
               ]
             },
             "state": {
               "type": "markdown",
               "state": {
-                "file": "start_here/!start_here.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false
-              }
+              },
+              "icon": "lucide-file",
+              "title": "README"
             }
           }
-        ]
+        ],
+        "stacked": true
       }
     ],
     "direction": "vertical"
@@ -134,8 +400,11 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabetical"
-              }
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
             }
           },
           {
@@ -152,7 +421,9 @@
             },
             "state": {
               "type": "recent-files",
-              "state": {}
+              "state": {},
+              "icon": "clock",
+              "title": "Recent Files"
             }
           },
           {
@@ -176,7 +447,9 @@
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical"
-              }
+              },
+              "icon": "lucide-search",
+              "title": "Search"
             }
           },
           {
@@ -193,14 +466,16 @@
             },
             "state": {
               "type": "bookmarks",
-              "state": {}
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
             }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 258.5
+    "width": 200
   },
   "right": {
     "id": "1a505861b22f276b",
@@ -225,7 +500,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "start_here/!start_here.md",
+                "file": "README.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -233,7 +508,9 @@
                 "searchQuery": "",
                 "backlinkCollapsed": false,
                 "unlinkedCollapsed": true
-              }
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for README"
             }
           },
           {
@@ -251,10 +528,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "start_here/!start_here.md",
+                "file": "README.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
-              }
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from README"
             }
           },
           {
@@ -274,7 +553,9 @@
               "state": {
                 "sortOrder": "frequency",
                 "useHierarchy": true
-              }
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
             }
           },
           {
@@ -292,8 +573,10 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "start_here/!start_here.md"
-              }
+                "file": "README.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of README"
             }
           },
           {
@@ -310,7 +593,9 @@
             },
             "state": {
               "type": "calendar",
-              "state": {}
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
             }
           },
           {
@@ -331,11 +616,13 @@
                 "sortOrder": "frequency",
                 "showSearch": false,
                 "searchQuery": ""
-              }
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
             }
           },
           {
-            "id": "e3a39869f59daa3f",
+            "id": "49fd3dbb86c81f3f",
             "type": "leaf",
             "pane-relief:history-v1": {
               "pos": 0,
@@ -348,78 +635,84 @@
             },
             "state": {
               "type": "quiet-outline",
-              "state": {}
+              "state": {},
+              "icon": "lines-of-text",
+              "title": "Quiet Outline"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:Create new base": false,
       "switcher:Open quick switcher": false,
       "canvas:Create new canvas": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "workspaces:Manage workspace layouts": false,
       "custom-sort:Toggle custom sorting": false,
       "dbfolder:Create a new database table": false,
       "obsidian-statusbar-pomo:Start pomodoro": false,
       "templater-obsidian:Templater": false,
-      "janitor:Janitor: scan vault": false
+      "workspaces:Manage workspace layouts": false,
+      "janitor:Janitor: scan vault": false,
+      "obsidian-kanban:Create new board": false
     }
   },
-  "active": "f50a0db8c3018a43",
+  "active": "48f23fc065e922ef",
+  "ophidian:layout-settings": {
+    "pane-relief:focus-lock": true
+  },
   "lastOpenFiles": [
-    "start_here (check if same then delete)/!start_here.md",
-    "start_here (check if same then delete)/Hotkeys.md",
-    "start_here (check if same then delete)/Appearance.md",
-    "start_here/!start_here.md",
-    "Command Center/!start_here.md",
-    "README.md",
+    "Tasks/2024/2024-26/2024-06-24.md",
     "start_here/Hotkeys.md",
     "start_here/Files & Links.md",
+    "start_here/Editor.md",
     "start_here/Core plugins.md",
     "start_here/Appearance.md",
     "start_here/!why_obsidian.md",
+    "start_here/!start_here.md",
+    "start_here/Community Plugins/Workspaces Plus.md",
+    "start_here/Community Plugins/Text Format.md",
+    "start_here/Community Plugins/Status Bar Pomodoro Timer.md",
+    "start_here/Community Plugins/Sort & Permute Lines.md",
+    "start_here/Community Plugins/Settings Search.md",
+    "start_here/Community Plugins/Recent Files.md",
+    "start_here/Community Plugins/Quiet Outline.md",
+    "start_here/Community Plugins/QuickAdd.md",
+    "start_here/Community Plugins/Quick Switcher++.md",
+    "start_here/Community Plugins/Quick Explorer.md",
+    "start_here/Community Plugins/Pane Relief.md",
+    "start_here/Community Plugins/Natural Language Dates.md",
+    "start_here/Community Plugins/Mousewheel Image Zoom.md",
+    "start_here/Community Plugins/Metadata Menu.md",
+    "start_here/Community Plugins/Kanban Example.md",
+    "start_here/Community Plugins/Kanban.md",
+    "start_here/Community Plugins/Janitor.md",
+    "start_here/Community Plugins/Hover Editor.md",
+    "Command Center/images/Screenshot 2023-12-29 at 11.59.02 PM.png",
+    "Command Center/images/Screenshot 2023-12-30 at 10.14.18 PM.png",
+    "Tasks/2024/2024-26",
+    "Tasks/2024",
+    "Tasks/2024/2024-27",
+    "Tasks/2024/2024-06",
+    "Tasks",
+    "TasksByWeeks/2024/KW26",
+    "TasksByWeeks/2024/2024-52",
+    "TasksByWeeks/2024/2024-51",
+    "TasksByWeeks/2024/2024-50",
+    "TasksByWeeks/2024/2024-49",
+    "images/title.png",
+    "start_here/Community Plugins/dataview/images/Screenshot 2023-12-26 at 4.35.30 PM.png",
     "images/Screenshot 2023-12-31 at 2.02.54 AM.png",
-    "Command Center/Inbox.md",
-    "computer_productivity/!start_here.md",
-    "computer_productivity/macOS/Alfred 5.md",
-    "templates/template effort/6_final_archive/archive/Archive.md",
-    "templates/template effort/6_final_archive/final_outputs/Final Outputs.md",
-    "templates/template effort/3_research_dev/learning_resources/Learning Resources.md",
-    "templates/template effort/3_research_dev/notes_ideas/Notes and Ideas.md",
-    "templates/template effort/3_research_dev/files_docs/Files and Documents.md",
-    "templates/template effort/6_final_archive/final_outputs",
-    "templates/template effort/6_final_archive/archive",
-    "templates/template effort/6_final_archive/Future Enhancements.md",
-    "templates/template effort/5_comm_collab/Feedback and Collaboration.md",
-    "templates/template effort/5_comm_collab/Contacts and Communication.md",
-    "templates/template effort/4_review_adjust/Self-Evaluation.md",
-    "templates/template effort/4_review_adjust/Improvement Plan.md",
-    "templates/template effort/3_research_dev/notes_ideas",
-    "templates/template effort/3_research_dev/learning_resources",
-    "templates/template effort/3_research_dev/files_docs",
-    "templates/template effort/2_plan_strategy/2 Progress Tracking.md",
-    "templates/template effort/2_plan_strategy/1 Action Plan.md",
-    "templates/template effort/6_final_archive",
-    "templates/template effort/5_comm_collab",
-    "templates/template effort/4_review_adjust",
-    "templates/template effort/3_research_dev",
-    "templates/template effort/2_plan_strategy",
     "start_here/Community Plugins/dataview/images/Screenshot 2023-12-26 at 4.36.22 PM.png",
     "start_here/Community Plugins/dataview/images/Screenshot 2023-12-26 at 5.21.39 PM.png",
     "start_here/Community Plugins/dataview/images/Screenshot 2023-12-26 at 4.36.10 PM.png",
     "start_here/Community Plugins/dataview/images/Screenshot 2023-12-26 at 4.36.17 PM.png",
-    "start_here/Community Plugins/dataview/images/Screenshot 2023-12-26 at 4.35.30 PM.png",
-    "start_here/Community Plugins/images/Screenshot 2023-12-29 at 9.59.40 PM.png",
-    "start_here/Community Plugins/images/Screenshot 2023-12-29 at 9.57.48 PM.png",
-    "start_here/Community Plugins/images/Screenshot 2023-12-29 at 9.46.39 PM.png",
-    "start_here/Community Plugins/images/Screenshot 2023-12-29 at 9.44.23 PM.png"
+    "start_here/Community Plugins/images/Screenshot 2023-12-29 at 9.59.40 PM.png"
   ]
 }
